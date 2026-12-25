@@ -1,0 +1,20 @@
+Standart kargo teslimat süresi 3 iş günüdür.|Paket varış tarihi?|Sevkiyatlar kaç günde ulaşır?|Standart kargo ne zaman gelir?|Siparişim adresime kaç günde ulaşır?|Kargo teslim süresi nedir?
+İade kodu 48 saat geçerlidir.|İade kodu kaç gün çalışır?|Geri gönderme şifresi ne zaman biter?|İade için aldığım kod geçerli mi?|Ürünü geri yollamak için kod süresi?|İade numarası kaç saat geçerli?
+Mağaza stok sayımı her pazartesi yapılır.|Envanter sayımı ne zaman?|Stokları haftanın hangi günü sayıyoruz?|Raftaki ürünler ne zaman sayılır?|Mağazada sayım günü hangisi?|Haftalık stok kontrolü ne zaman?
+Şifre yenileme bağlantısı 15 dakika geçerlidir.|Parola yenileme bağlantısı?|Şifre sıfırlama süresi nedir?|Unuttuğum parolayı değiştirme linki kaç dakika açık?|Şifre yenileme linki ne zaman kapanır?|Hesap parolası sıfırlama süresi?
+Depo giriş kapısı 08.00 itibarıyla açılır.|Depo kaçta açılır?|Depoya giriş saati nedir?|Sabah ambar kapısı ne zaman açılıyor?|Depo giriş kapısı kaçta açılır?|Mal kabul binasına sabah kaçta girerim?
+Fatura ödeme vadesi 30 gündür.|Fatura vadesi nedir?|Ödeme için kaç günüm var?|Tedarikçi faturasını ne zaman öderiz?|Borç kapatma süresi?|Faturada son ödeme ne zaman?
+Eğitim kaydı cuma günü kapanır.|Eğitim başvurusu ne zaman bitiyor?|Kursa yazılmak için son gün?|Eğitim kaydı hangi gün kapanır?|Seminer kayıtları ne zaman bitiyor?|Eğitime katılmak için son tarih?
+Ürün transferi için bölge yöneticisi onayı gerekir.|Ürün transferini kim onaylar?|Mağazalar arası sevk için kimin izni gerekli?|Transfer yetkilisi kim?|Ürünü başka şubeye taşımayı kim onaylar?|Transfer onayı kimden alınır?
+Kasiyer vardiyası yedi saat sürer.|Kasiyer kaç saat çalışır?|Kasa personelinin mesai süresi?|Vardiya süresi kaç saat?|Kasada çalışanların vardiyası ne kadar?|Ödeme noktasında çalışma süresi ne?
+Kırık ürünler karantina rafına ayrılır.|Kırılan ürünleri nereye koyarım?|Hasarlı parçalar hangi rafta?|Kırık ürünlerin yeri?|Karantina rafına ne konur?|Zarar gören malı nereye ayırayım?
+Fiyat etiketi değişikliği satış öncesi yapılır.|Etiket ne zaman değiştirilir?|Fiyat etiketi güncelleme zamanı?|Zam etiketi ne zaman takılır?|Fiyat değişikliğini ne zaman gösteririm?|Satıştan önce etiket yenilenir mi?
+Hafta sonu indirim oranı yüzde ondur.|Cumartesi ne kadar indirim var?|Hafta sonu kampanyası yüzde kaç?|Pazar günü fiyat avantajı nedir?|Hafta sonu indirimi nedir?|İndirim oranı kaç?
+Soğuk zincir ihlali kalite ekibine bildirilir.|Soğuk zincir bozulursa kime iletirim?|Isınan sevkiyatı kime bildiririm?|Sıcaklık ihlalinin muhatabı kim?|Soğutma sorunu hangi ekibe gider?|Zincir ihlalinde kim haberdar edilir?
+Kayıp kart güvenlik masasına teslim edilir.|Bulduğum kartı nereye götüreyim?|Kayıp kartları kim topluyor?|Yerde bulunan personel kartını kime veririm?|Güvenliğe hangi kayıp eşya teslim edilir?|Kayıp kart teslim yeri?
+Gün sonu raporu müdüre eposta ile gönderilir.|Kapanış raporu kime gider?|Gün sonu raporu hangi kanaldan iletilir?|Akşam raporunu nereye yollayayım?|Gün sonu verisini kim alır?|Kapanış dökümü nasıl paylaşılır?
+Yıllık izin talebi iki hafta önce açılır.|Tatil başvurusu ne kadar önce yapılmalı?|Yıllık izin ne zaman istenir?|İzne çıkmadan kaç gün önce talep açmalıyım?|İzin için bildirim süresi?|Yıllık izin başvuru zamanı?
+Kasa açılışı çift imza gerektirir.|Kasa açarken kaç imza gerekli?|Kasa açılış prosedürü nedir?|Tek kişi kasayı açabilir mi?|Sabah kasayı kimler imzalar?|Kasa için imza sayısı nedir?
+Deneme kabinine en fazla beş parça alınır.|Kabine kaç ürün sokulur?|Deneme sınırı nedir?|Soyunma odasına kaç giysi alırım?|Kabin parça limiti nedir?|Aynı anda kaç parça denenebilir?
+Hediye çeki bir yıl geçerlidir.|Hediye çeki ne zaman biter?|Kuponun kullanım ömrü ne?|Hediye kartının son tarihi?|Çek geçerlilik süresi?|Armağan kuponunu kaç ay kullanabilirim?
+Mağaza kapanış saati 22.00 olarak belirlenmiştir.|Şube kaçta kapanır?|Mağaza akşam kaça kadar açık?|Son müşteri saat kaçta çıkar?|Mağaza kapanış saati nedir?|Dükkan ne zaman kapanıyor?

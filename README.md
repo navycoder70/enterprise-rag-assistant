@@ -92,3 +92,28 @@ This is a local portfolio application. Use synthetic documents. Clearing the coo
 
 Next milestones include OIDC and audit logs, background indexing with retry and cleanup, a learned reranker, OCR, and a larger Turkish benchmark comparing extractive and local model configurations. See [CI](.github/workflows/check.yml) for the Compose smoke test.
 
+## Retrieval experiment · 100 questions
+
+[Read the case study](https://navycoder70.github.io/en/projects/atlas/). The original 12-query application check remains separate. This experiment compares retrievers offline, without changing the default application. Each of 20 synthetic Turkish passages has five manually constructed queries. One passage is relevant per query. No generative model, answer scoring or external inference API is involved.
+
+| Method | Recall@3 | MRR | Local p95 ms |
+| --- | ---: | ---: | ---: |
+| BM25 | 58% | .5617 | .564 |
+| MiniLM | 87% | .8248 | 11.949 |
+| Hybrid | 90% | .8634 | 12.498 |
+| Hybrid + trigram rerank | 92% | .8689 | 12.242 |
+
+Times are nearest-rank CPU timings per question including query embedding when applicable, excluding startup and indexing. The hybrid adds normalized BM25 with weight .2 to cosine similarity. Character trigram Jaccard reranks five candidates. Zero API charge excludes hardware, power and maintenance. The small, curated corpus has no held-out business questions. Do not infer production accuracy from these differences.
+
+Use an isolated Python 3.12 environment from the repository root.
+
+```sh
+pip install tokenizers==0.21.4 onnxruntime numpy
+mkdir -p .models
+base=https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/resolve/2c4055b12046f11709e9df2c122e59ffbdc2f900
+curl -fL "$base/tokenizer.json" -o .models/tokenizer.json
+curl -fL "$base/onnx/model_quantized.onnx" -o .models/encoder.onnx
+python ai/benchmark.py
+```
+
+See ai/retrieval-results.json for each expected source, first hit and rank. Rank zero indicates no lexical match.
