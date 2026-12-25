@@ -1,0 +1,56 @@
+services:
+  gateway:
+    build: .
+    environment:
+      AI_URL: http://ai:8100
+    ports:
+      - "127.0.0.1:5080:8080"
+    depends_on:
+      ai:
+        condition: service_healthy
+  ai:
+    build: ./ai
+    restart: on-failure
+    environment:
+      DATABASE_URL: postgresql+psycopg://desk:${POSTGRES_PASSWORD:-desk_local}@postgres/desk
+      REDIS_URL: redis://redis:6379/0
+      QDRANT_URL: http://qdrant:6333
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      CHAT_MODEL: ${CHAT_MODEL:-}
+      EMBED_MODEL: ${EMBED_MODEL:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      qdrant:
+        condition: service_started
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8100/openapi.json')"]
+      interval: 5s
+      retries: 20
+      timeout: 4s
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: desk
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-desk_local}
+      POSTGRES_DB: desk
+    volumes:
+      - records:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U desk -d desk"]
+      interval: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: redis-server --save "" --appendonly no
+  qdrant:
+    image: qdrant/qdrant:v1.16.3
+    volumes:
+      - vectors:/qdrant/storage
+volumes:
+  records:
+  vectors:

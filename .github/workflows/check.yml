@@ -1,0 +1,24 @@
+name: verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r ai/requirements.lock
+      - run: python -m pytest -q && python evaluate_desk.py
+        working-directory: ai
+      - run: docker compose up -d --build --wait
+      - name: Exercise the complete stack
+        run: |
+          url=http://localhost:5080/api
+          curl -fsS -c /tmp/desk.cookies "$url/desk"
+          curl -fsS -b /tmp/desk.cookies -H 'X-Desk: 1' -F file=@samples/operasyon.txt "$url/documents"
+          curl -fsS -b /tmp/desk.cookies -H 'X-Desk: 1' -H 'Content-Type: application/json' -d '{"question":"İade kodu kaç saat geçerli?"}' "$url/ask" | grep '48 saat'
+      - if: always()
+        run: docker compose logs --tail=50 && docker compose down
