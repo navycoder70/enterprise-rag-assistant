@@ -67,22 +67,23 @@ def rank(query, mode):
     return sorted(order[:5],key=score,reverse=True)+list(order[5:])
 
 
-report = {}
-traces = []
-for mode in ["BM25","MiniLM","Hybrid","Hybrid + trigrams"]:
-    elapsed, ranks = [], []
-    for query,label in questions:
-        start = perf_counter()
-        result = list(rank(query,mode))
-        elapsed.append((perf_counter()-start)*1000)
-        n = result.index(label)+1 if label in result else 0
-        ranks.append(n)
-        traces.append(dict(mode=mode,query=query,expected=docs[label],rank=n,
-                           first=docs[result[0]] if result else None))
-    report[mode] = dict(hits=sum(0<r<=3 for r in ranks),
-                        mrr=round(sum(1/r for r in ranks if r)/len(ranks),4),
-                        p95=round(sorted(elapsed)[94],3),api_usd=0)
-print(report)
-(root/"retrieval-results.json").write_text(json.dumps(dict(report=report,traces=traces),
-    ensure_ascii=False,indent=2),encoding="utf8")
-assert report["MiniLM"]["hits"]>=60
+if __name__ == "__main__":
+    report = {}
+    traces = []
+    for mode in ["BM25","MiniLM","Hybrid","Hybrid + trigrams"]:
+        elapsed, ranks = [], []
+        for query,label in questions:
+            start = perf_counter()
+            result = list(rank(query,mode))
+            elapsed.append((perf_counter()-start)*1000)
+            n = result.index(label)+1 if label in result else 0
+            ranks.append(n)
+            traces.append(dict(mode=mode,query=query,expected=docs[label],rank=n,
+                               first=docs[result[0]] if result else None))
+        report[mode] = dict(hits=sum(0<r<=3 for r in ranks),
+                            mrr=round(sum(1/r for r in ranks if r)/len(ranks),4),
+                            p95=round(sorted(elapsed)[94],3),api_usd=0)
+    print(report)
+    (root/"retrieval-results.json").write_text(json.dumps(dict(report=report,traces=traces),
+        ensure_ascii=False,indent=2),encoding="utf8")
+    assert report["MiniLM"]["hits"]>=60
