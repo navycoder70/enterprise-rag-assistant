@@ -1,0 +1,1333 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "summary": {
+    "correct": 22,
+    "abstained": 27,
+    "unknown_rejected": 1,
+    "input_tokens": 12609,
+    "p95_ms": 735.452
+  },
+  "rows": [
+    {
+      "question": "Paket varış tarihi?",
+      "candidates": [
+        18,
+        15,
+        5
+      ],
+      "gold": 0,
+      "chosen": 18,
+      "tokens": 102,
+      "ms": 382.756
+    },
+    {
+      "question": "Sevkiyatlar kaç günde ulaşır?",
+      "candidates": [
+        0,
+        5,
+        8
+      ],
+      "gold": 0,
+      "chosen": 0,
+      "tokens": 107,
+      "ms": 391.822
+    },
+    {
+      "question": "Standart kargo ne zaman gelir?",
+      "candidates": [
+        5,
+        0,
+        18
+      ],
+      "gold": 0,
+      "chosen": null,
+      "tokens": 100,
+      "ms": 433.543
+    },
+    {
+      "question": "Siparişim adresime kaç günde ulaşır?",
+      "candidates": [
+        5,
+        3,
+        0
+      ],
+      "gold": 0,
+      "chosen": 5,
+      "tokens": 120,
+      "ms": 812.608
+    },
+    {
+      "question": "Kargo teslim süresi nedir?",
+      "candidates": [
+        5,
+        13,
+        0
+      ],
+      "gold": 0,
+      "chosen": null,
+      "tokens": 106,
+      "ms": 494.818
+    },
+    {
+      "question": "İade kodu kaç gün çalışır?",
+      "candidates": [
+        5,
+        1,
+        0
+      ],
+      "gold": 1,
+      "chosen": 5,
+      "tokens": 108,
+      "ms": 438.817
+    },
+    {
+      "question": "Geri gönderme şifresi ne zaman biter?",
+      "candidates": [
+        13,
+        14,
+        3
+      ],
+      "gold": 1,
+      "chosen": 13,
+      "tokens": 121,
+      "ms": 566.346
+    },
+    {
+      "question": "İade için aldığım kod geçerli mi?",
+      "candidates": [
+        7,
+        13,
+        1
+      ],
+      "gold": 1,
+      "chosen": 7,
+      "tokens": 116,
+      "ms": 539.335
+    },
+    {
+      "question": "Ürünü geri yollamak için kod süresi?",
+      "candidates": [
+        3,
+        7,
+        0
+      ],
+      "gold": 1,
+      "chosen": null,
+      "tokens": 129,
+      "ms": 468.759
+    },
+    {
+      "question": "İade numarası kaç saat geçerli?",
+      "candidates": [
+        1,
+        8,
+        19
+      ],
+      "gold": 1,
+      "chosen": 1,
+      "tokens": 107,
+      "ms": 393.371
+    },
+    {
+      "question": "Envanter sayımı ne zaman?",
+      "candidates": [
+        18,
+        17,
+        2
+      ],
+      "gold": 2,
+      "chosen": 18,
+      "tokens": 103,
+      "ms": 434.952
+    },
+    {
+      "question": "Stokları haftanın hangi günü sayıyoruz?",
+      "candidates": [
+        0,
+        15,
+        8
+      ],
+      "gold": 2,
+      "chosen": 0,
+      "tokens": 117,
+      "ms": 627.554
+    },
+    {
+      "question": "Raftaki ürünler ne zaman sayılır?",
+      "candidates": [
+        9,
+        19,
+        10
+      ],
+      "gold": 2,
+      "chosen": 9,
+      "tokens": 129,
+      "ms": 657.05
+    },
+    {
+      "question": "Mağazada sayım günü hangisi?",
+      "candidates": [
+        2,
+        10,
+        19
+      ],
+      "gold": 2,
+      "chosen": 2,
+      "tokens": 122,
+      "ms": 656.712
+    },
+    {
+      "question": "Haftalık stok kontrolü ne zaman?",
+      "candidates": [
+        11,
+        2,
+        15
+      ],
+      "gold": 2,
+      "chosen": null,
+      "tokens": 114,
+      "ms": 496.507
+    },
+    {
+      "question": "Parola yenileme bağlantısı?",
+      "candidates": [
+        3,
+        9,
+        13
+      ],
+      "gold": 3,
+      "chosen": 3,
+      "tokens": 119,
+      "ms": 459.278
+    },
+    {
+      "question": "Şifre sıfırlama süresi nedir?",
+      "candidates": [
+        5,
+        0,
+        3
+      ],
+      "gold": 3,
+      "chosen": 5,
+      "tokens": 119,
+      "ms": 417.532
+    },
+    {
+      "question": "Unuttuğum parolayı değiştirme linki kaç dakika açık?",
+      "candidates": [
+        13,
+        3,
+        16
+      ],
+      "gold": 3,
+      "chosen": 13,
+      "tokens": 129,
+      "ms": 452.888
+    },
+    {
+      "question": "Şifre yenileme linki ne zaman kapanır?",
+      "candidates": [
+        3,
+        19,
+        6
+      ],
+      "gold": 3,
+      "chosen": null,
+      "tokens": 121,
+      "ms": 452.081
+    },
+    {
+      "question": "Hesap parolası sıfırlama süresi?",
+      "candidates": [
+        16,
+        0,
+        3
+      ],
+      "gold": 3,
+      "chosen": 16,
+      "tokens": 120,
+      "ms": 465.826
+    },
+    {
+      "question": "Depo kaçta açılır?",
+      "candidates": [
+        17,
+        4,
+        19
+      ],
+      "gold": 4,
+      "chosen": 17,
+      "tokens": 119,
+      "ms": 427.993
+    },
+    {
+      "question": "Depoya giriş saati nedir?",
+      "candidates": [
+        4,
+        19,
+        3
+      ],
+      "gold": 4,
+      "chosen": 4,
+      "tokens": 125,
+      "ms": 444.521
+    },
+    {
+      "question": "Sabah ambar kapısı ne zaman açılıyor?",
+      "candidates": [
+        19,
+        16,
+        4
+      ],
+      "gold": 4,
+      "chosen": 19,
+      "tokens": 127,
+      "ms": 454.044
+    },
+    {
+      "question": "Depo giriş kapısı kaçta açılır?",
+      "candidates": [
+        16,
+        4,
+        19
+      ],
+      "gold": 4,
+      "chosen": 16,
+      "tokens": 127,
+      "ms": 445.191
+    },
+    {
+      "question": "Mal kabul binasına sabah kaçta girerim?",
+      "candidates": [
+        4,
+        19,
+        0
+      ],
+      "gold": 4,
+      "chosen": 4,
+      "tokens": 126,
+      "ms": 432.171
+    },
+    {
+      "question": "Fatura vadesi nedir?",
+      "candidates": [
+        16,
+        4,
+        5
+      ],
+      "gold": 5,
+      "chosen": 16,
+      "tokens": 108,
+      "ms": 385.241
+    },
+    {
+      "question": "Ödeme için kaç günüm var?",
+      "candidates": [
+        8,
+        5,
+        0
+      ],
+      "gold": 5,
+      "chosen": 8,
+      "tokens": 103,
+      "ms": 375.533
+    },
+    {
+      "question": "Tedarikçi faturasını ne zaman öderiz?",
+      "candidates": [
+        5,
+        18,
+        10
+      ],
+      "gold": 5,
+      "chosen": 5,
+      "tokens": 115,
+      "ms": 403.058
+    },
+    {
+      "question": "Borç kapatma süresi?",
+      "candidates": [
+        0,
+        19,
+        5
+      ],
+      "gold": 5,
+      "chosen": 19,
+      "tokens": 109,
+      "ms": 382.144
+    },
+    {
+      "question": "Faturada son ödeme ne zaman?",
+      "candidates": [
+        14,
+        5,
+        18
+      ],
+      "gold": 5,
+      "chosen": 14,
+      "tokens": 103,
+      "ms": 371.388
+    },
+    {
+      "question": "Eğitim başvurusu ne zaman bitiyor?",
+      "candidates": [
+        6,
+        19,
+        5
+      ],
+      "gold": 6,
+      "chosen": 6,
+      "tokens": 109,
+      "ms": 398.371
+    },
+    {
+      "question": "Kursa yazılmak için son gün?",
+      "candidates": [
+        19,
+        6,
+        14
+      ],
+      "gold": 6,
+      "chosen": 19,
+      "tokens": 114,
+      "ms": 399.675
+    },
+    {
+      "question": "Eğitim kaydı hangi gün kapanır?",
+      "candidates": [
+        14,
+        6,
+        19
+      ],
+      "gold": 6,
+      "chosen": null,
+      "tokens": 115,
+      "ms": 411.186
+    },
+    {
+      "question": "Seminer kayıtları ne zaman bitiyor?",
+      "candidates": [
+        19,
+        6,
+        15
+      ],
+      "gold": 6,
+      "chosen": 19,
+      "tokens": 115,
+      "ms": 401.791
+    },
+    {
+      "question": "Eğitime katılmak için son tarih?",
+      "candidates": [
+        15,
+        7,
+        6
+      ],
+      "gold": 6,
+      "chosen": null,
+      "tokens": 117,
+      "ms": 414.596
+    },
+    {
+      "question": "Ürün transferini kim onaylar?",
+      "candidates": [
+        13,
+        7,
+        10
+      ],
+      "gold": 7,
+      "chosen": null,
+      "tokens": 120,
+      "ms": 424.761
+    },
+    {
+      "question": "Mağazalar arası sevk için kimin izni gerekli?",
+      "candidates": [
+        7,
+        0,
+        16
+      ],
+      "gold": 7,
+      "chosen": 7,
+      "tokens": 126,
+      "ms": 446.189
+    },
+    {
+      "question": "Transfer yetkilisi kim?",
+      "candidates": [
+        13,
+        14,
+        7
+      ],
+      "gold": 7,
+      "chosen": 13,
+      "tokens": 110,
+      "ms": 393.569
+    },
+    {
+      "question": "Ürünü başka şubeye taşımayı kim onaylar?",
+      "candidates": [
+        10,
+        7,
+        14
+      ],
+      "gold": 7,
+      "chosen": 7,
+      "tokens": 134,
+      "ms": 468.377
+    },
+    {
+      "question": "Transfer onayı kimden alınır?",
+      "candidates": [
+        7,
+        13,
+        17
+      ],
+      "gold": 7,
+      "chosen": null,
+      "tokens": 112,
+      "ms": 391.998
+    },
+    {
+      "question": "Kasiyer kaç saat çalışır?",
+      "candidates": [
+        1,
+        0,
+        8
+      ],
+      "gold": 8,
+      "chosen": 1,
+      "tokens": 104,
+      "ms": 372.758
+    },
+    {
+      "question": "Kasa personelinin mesai süresi?",
+      "candidates": [
+        17,
+        0,
+        14
+      ],
+      "gold": 8,
+      "chosen": 17,
+      "tokens": 111,
+      "ms": 401.047
+    },
+    {
+      "question": "Vardiya süresi kaç saat?",
+      "candidates": [
+        1,
+        0,
+        8
+      ],
+      "gold": 8,
+      "chosen": 1,
+      "tokens": 101,
+      "ms": 365.117
+    },
+    {
+      "question": "Kasada çalışanların vardiyası ne kadar?",
+      "candidates": [
+        17,
+        14,
+        8
+      ],
+      "gold": 8,
+      "chosen": 17,
+      "tokens": 114,
+      "ms": 521.343
+    },
+    {
+      "question": "Ödeme noktasında çalışma süresi ne?",
+      "candidates": [
+        8,
+        0,
+        5
+      ],
+      "gold": 8,
+      "chosen": null,
+      "tokens": 109,
+      "ms": 653.112
+    },
+    {
+      "question": "Kırılan ürünleri nereye koyarım?",
+      "candidates": [
+        9,
+        12,
+        17
+      ],
+      "gold": 9,
+      "chosen": 9,
+      "tokens": 119,
+      "ms": 740.525
+    },
+    {
+      "question": "Hasarlı parçalar hangi rafta?",
+      "candidates": [
+        17,
+        13,
+        9
+      ],
+      "gold": 9,
+      "chosen": 17,
+      "tokens": 110,
+      "ms": 745.74
+    },
+    {
+      "question": "Kırık ürünlerin yeri?",
+      "candidates": [
+        17,
+        9,
+        12
+      ],
+      "gold": 9,
+      "chosen": 17,
+      "tokens": 113,
+      "ms": 735.452
+    },
+    {
+      "question": "Karantina rafına ne konur?",
+      "candidates": [
+        9,
+        17,
+        13
+      ],
+      "gold": 9,
+      "chosen": 9,
+      "tokens": 110,
+      "ms": 737.71
+    },
+    {
+      "question": "Zarar gören malı nereye ayırayım?",
+      "candidates": [
+        17,
+        12,
+        9
+      ],
+      "gold": 9,
+      "chosen": 17,
+      "tokens": 116,
+      "ms": 721.296
+    },
+    {
+      "question": "Etiket ne zaman değiştirilir?",
+      "candidates": [
+        18,
+        10,
+        19
+      ],
+      "gold": 10,
+      "chosen": null,
+      "tokens": 120,
+      "ms": 749.888
+    },
+    {
+      "question": "Fiyat etiketi güncelleme zamanı?",
+      "candidates": [
+        10,
+        18,
+        19
+      ],
+      "gold": 10,
+      "chosen": null,
+      "tokens": 121,
+      "ms": 726.815
+    },
+    {
+      "question": "Zam etiketi ne zaman takılır?",
+      "candidates": [
+        19,
+        15,
+        10
+      ],
+      "gold": 10,
+      "chosen": null,
+      "tokens": 128,
+      "ms": 671.521
+    },
+    {
+      "question": "Fiyat değişikliğini ne zaman gösteririm?",
+      "candidates": [
+        19,
+        10,
+        18
+      ],
+      "gold": 10,
+      "chosen": null,
+      "tokens": 125,
+      "ms": 483.294
+    },
+    {
+      "question": "Satıştan önce etiket yenilenir mi?",
+      "candidates": [
+        10,
+        15,
+        19
+      ],
+      "gold": 10,
+      "chosen": 10,
+      "tokens": 130,
+      "ms": 409.867
+    },
+    {
+      "question": "Cumartesi ne kadar indirim var?",
+      "candidates": [
+        10,
+        18,
+        11
+      ],
+      "gold": 11,
+      "chosen": null,
+      "tokens": 111,
+      "ms": 458.29
+    },
+    {
+      "question": "Hafta sonu kampanyası yüzde kaç?",
+      "candidates": [
+        5,
+        11,
+        15
+      ],
+      "gold": 11,
+      "chosen": 5,
+      "tokens": 112,
+      "ms": 347.518
+    },
+    {
+      "question": "Pazar günü fiyat avantajı nedir?",
+      "candidates": [
+        10,
+        11,
+        2
+      ],
+      "gold": 11,
+      "chosen": 10,
+      "tokens": 118,
+      "ms": 317.256
+    },
+    {
+      "question": "Hafta sonu indirimi nedir?",
+      "candidates": [
+        10,
+        15,
+        11
+      ],
+      "gold": 11,
+      "chosen": null,
+      "tokens": 119,
+      "ms": 276.28
+    },
+    {
+      "question": "İndirim oranı kaç?",
+      "candidates": [
+        5,
+        11,
+        10
+      ],
+      "gold": 11,
+      "chosen": null,
+      "tokens": 110,
+      "ms": 297.537
+    },
+    {
+      "question": "Soğuk zincir bozulursa kime iletirim?",
+      "candidates": [
+        12,
+        9,
+        17
+      ],
+      "gold": 12,
+      "chosen": 9,
+      "tokens": 116,
+      "ms": 317.295
+    },
+    {
+      "question": "Isınan sevkiyatı kime bildiririm?",
+      "candidates": [
+        7,
+        13,
+        14
+      ],
+      "gold": 12,
+      "chosen": 7,
+      "tokens": 119,
+      "ms": 246.789
+    },
+    {
+      "question": "Sıcaklık ihlalinin muhatabı kim?",
+      "candidates": [
+        13,
+        12,
+        9
+      ],
+      "gold": 12,
+      "chosen": 13,
+      "tokens": 117,
+      "ms": 270.078
+    },
+    {
+      "question": "Soğutma sorunu hangi ekibe gider?",
+      "candidates": [
+        12,
+        9,
+        17
+      ],
+      "gold": 12,
+      "chosen": 12,
+      "tokens": 114,
+      "ms": 508.142
+    },
+    {
+      "question": "Zincir ihlalinde kim haberdar edilir?",
+      "candidates": [
+        12,
+        14,
+        13
+      ],
+      "gold": 12,
+      "chosen": null,
+      "tokens": 114,
+      "ms": 502.471
+    },
+    {
+      "question": "Bulduğum kartı nereye götüreyim?",
+      "candidates": [
+        16,
+        13,
+        5
+      ],
+      "gold": 13,
+      "chosen": 16,
+      "tokens": 108,
+      "ms": 557.587
+    },
+    {
+      "question": "Kayıp kartları kim topluyor?",
+      "candidates": [
+        13,
+        9,
+        16
+      ],
+      "gold": 13,
+      "chosen": null,
+      "tokens": 112,
+      "ms": 462.549
+    },
+    {
+      "question": "Yerde bulunan personel kartını kime veririm?",
+      "candidates": [
+        14,
+        16,
+        13
+      ],
+      "gold": 13,
+      "chosen": 14,
+      "tokens": 116,
+      "ms": 581.282
+    },
+    {
+      "question": "Güvenliğe hangi kayıp eşya teslim edilir?",
+      "candidates": [
+        12,
+        13,
+        9
+      ],
+      "gold": 13,
+      "chosen": null,
+      "tokens": 120,
+      "ms": 446.194
+    },
+    {
+      "question": "Kayıp kart teslim yeri?",
+      "candidates": [
+        13,
+        9,
+        14
+      ],
+      "gold": 13,
+      "chosen": null,
+      "tokens": 112,
+      "ms": 409.438
+    },
+    {
+      "question": "Kapanış raporu kime gider?",
+      "candidates": [
+        19,
+        6,
+        14
+      ],
+      "gold": 14,
+      "chosen": 19,
+      "tokens": 111,
+      "ms": 404.557
+    },
+    {
+      "question": "Gün sonu raporu hangi kanaldan iletilir?",
+      "candidates": [
+        13,
+        14,
+        19
+      ],
+      "gold": 14,
+      "chosen": null,
+      "tokens": 119,
+      "ms": 385.709
+    },
+    {
+      "question": "Akşam raporunu nereye yollayayım?",
+      "candidates": [
+        14,
+        19,
+        13
+      ],
+      "gold": 14,
+      "chosen": 14,
+      "tokens": 119,
+      "ms": 415.059
+    },
+    {
+      "question": "Gün sonu verisini kim alır?",
+      "candidates": [
+        5,
+        13,
+        14
+      ],
+      "gold": 14,
+      "chosen": 5,
+      "tokens": 107,
+      "ms": 392.477
+    },
+    {
+      "question": "Kapanış dökümü nasıl paylaşılır?",
+      "candidates": [
+        13,
+        19,
+        9
+      ],
+      "gold": 14,
+      "chosen": null,
+      "tokens": 124,
+      "ms": 469.391
+    },
+    {
+      "question": "Tatil başvurusu ne kadar önce yapılmalı?",
+      "candidates": [
+        15,
+        5,
+        18
+      ],
+      "gold": 15,
+      "chosen": 15,
+      "tokens": 115,
+      "ms": 456.262
+    },
+    {
+      "question": "Yıllık izin ne zaman istenir?",
+      "candidates": [
+        18,
+        5,
+        15
+      ],
+      "gold": 15,
+      "chosen": 18,
+      "tokens": 108,
+      "ms": 453.321
+    },
+    {
+      "question": "İzne çıkmadan kaç gün önce talep açmalıyım?",
+      "candidates": [
+        19,
+        15,
+        14
+      ],
+      "gold": 15,
+      "chosen": 19,
+      "tokens": 133,
+      "ms": 494.54
+    },
+    {
+      "question": "İzin için bildirim süresi?",
+      "candidates": [
+        15,
+        7,
+        14
+      ],
+      "gold": 15,
+      "chosen": 15,
+      "tokens": 122,
+      "ms": 417.633
+    },
+    {
+      "question": "Yıllık izin başvuru zamanı?",
+      "candidates": [
+        18,
+        5,
+        15
+      ],
+      "gold": 15,
+      "chosen": 18,
+      "tokens": 109,
+      "ms": 388.774
+    },
+    {
+      "question": "Kasa açarken kaç imza gerekli?",
+      "candidates": [
+        17,
+        16,
+        13
+      ],
+      "gold": 16,
+      "chosen": 17,
+      "tokens": 109,
+      "ms": 397.27
+    },
+    {
+      "question": "Kasa açılış prosedürü nedir?",
+      "candidates": [
+        16,
+        4,
+        19
+      ],
+      "gold": 16,
+      "chosen": 16,
+      "tokens": 123,
+      "ms": 442.006
+    },
+    {
+      "question": "Tek kişi kasayı açabilir mi?",
+      "candidates": [
+        4,
+        13,
+        16
+      ],
+      "gold": 16,
+      "chosen": 4,
+      "tokens": 117,
+      "ms": 386.458
+    },
+    {
+      "question": "Sabah kasayı kimler imzalar?",
+      "candidates": [
+        4,
+        16,
+        14
+      ],
+      "gold": 16,
+      "chosen": 4,
+      "tokens": 119,
+      "ms": 417.999
+    },
+    {
+      "question": "Kasa için imza sayısı nedir?",
+      "candidates": [
+        16,
+        13,
+        18
+      ],
+      "gold": 16,
+      "chosen": null,
+      "tokens": 106,
+      "ms": 376.068
+    },
+    {
+      "question": "Kabine kaç ürün sokulur?",
+      "candidates": [
+        7,
+        9,
+        17
+      ],
+      "gold": 17,
+      "chosen": 7,
+      "tokens": 116,
+      "ms": 390.18
+    },
+    {
+      "question": "Deneme sınırı nedir?",
+      "candidates": [
+        6,
+        17,
+        16
+      ],
+      "gold": 17,
+      "chosen": 6,
+      "tokens": 103,
+      "ms": 366.616
+    },
+    {
+      "question": "Soyunma odasına kaç giysi alırım?",
+      "candidates": [
+        17,
+        0,
+        9
+      ],
+      "gold": 17,
+      "chosen": 17,
+      "tokens": 118,
+      "ms": 554.695
+    },
+    {
+      "question": "Kabin parça limiti nedir?",
+      "candidates": [
+        9,
+        4,
+        17
+      ],
+      "gold": 17,
+      "chosen": 9,
+      "tokens": 117,
+      "ms": 444.423
+    },
+    {
+      "question": "Aynı anda kaç parça denenebilir?",
+      "candidates": [
+        1,
+        17,
+        3
+      ],
+      "gold": 17,
+      "chosen": 1,
+      "tokens": 114,
+      "ms": 400.297
+    },
+    {
+      "question": "Hediye çeki ne zaman biter?",
+      "candidates": [
+        18,
+        5,
+        10
+      ],
+      "gold": 18,
+      "chosen": 18,
+      "tokens": 110,
+      "ms": 420.413
+    },
+    {
+      "question": "Kuponun kullanım ömrü ne?",
+      "candidates": [
+        18,
+        17,
+        5
+      ],
+      "gold": 18,
+      "chosen": 18,
+      "tokens": 102,
+      "ms": 353.958
+    },
+    {
+      "question": "Hediye kartının son tarihi?",
+      "candidates": [
+        5,
+        18,
+        13
+      ],
+      "gold": 18,
+      "chosen": 5,
+      "tokens": 102,
+      "ms": 372.055
+    },
+    {
+      "question": "Çek geçerlilik süresi?",
+      "candidates": [
+        0,
+        18,
+        5
+      ],
+      "gold": 18,
+      "chosen": null,
+      "tokens": 104,
+      "ms": 368.058
+    },
+    {
+      "question": "Armağan kuponunu kaç ay kullanabilirim?",
+      "candidates": [
+        15,
+        5,
+        18
+      ],
+      "gold": 18,
+      "chosen": 15,
+      "tokens": 111,
+      "ms": 404.022
+    },
+    {
+      "question": "Şube kaçta kapanır?",
+      "candidates": [
+        4,
+        6,
+        19
+      ],
+      "gold": 19,
+      "chosen": 4,
+      "tokens": 115,
+      "ms": 388.598
+    },
+    {
+      "question": "Mağaza akşam kaça kadar açık?",
+      "candidates": [
+        19,
+        2,
+        4
+      ],
+      "gold": 19,
+      "chosen": 19,
+      "tokens": 125,
+      "ms": 434.085
+    },
+    {
+      "question": "Son müşteri saat kaçta çıkar?",
+      "candidates": [
+        1,
+        8,
+        19
+      ],
+      "gold": 19,
+      "chosen": 1,
+      "tokens": 108,
+      "ms": 391.99
+    },
+    {
+      "question": "Mağaza kapanış saati nedir?",
+      "candidates": [
+        6,
+        19,
+        4
+      ],
+      "gold": 19,
+      "chosen": null,
+      "tokens": 117,
+      "ms": 413.003
+    },
+    {
+      "question": "Dükkan ne zaman kapanıyor?",
+      "candidates": [
+        19,
+        4,
+        6
+      ],
+      "gold": 19,
+      "chosen": null,
+      "tokens": 117,
+      "ms": 423.967
+    },
+    {
+      "question": "Kargo ücreti kaç TL?",
+      "candidates": [
+        15,
+        5,
+        18
+      ],
+      "gold": null,
+      "chosen": 15,
+      "tokens": 103,
+      "ms": 379.885
+    },
+    {
+      "question": "Kasiyer ne kadar maaş alır?",
+      "candidates": [
+        5,
+        1,
+        0
+      ],
+      "gold": null,
+      "chosen": 5,
+      "tokens": 104,
+      "ms": 376.919
+    },
+    {
+      "question": "Yemek kartı limiti nedir?",
+      "candidates": [
+        2,
+        18,
+        17
+      ],
+      "gold": null,
+      "chosen": 2,
+      "tokens": 104,
+      "ms": 390.962
+    },
+    {
+      "question": "İade parası ne zaman yatar?",
+      "candidates": [
+        9,
+        13,
+        3
+      ],
+      "gold": null,
+      "chosen": 9,
+      "tokens": 116,
+      "ms": 373.553
+    },
+    {
+      "question": "Yıllık izin kaç gün?",
+      "candidates": [
+        17,
+        4,
+        19
+      ],
+      "gold": null,
+      "chosen": 17,
+      "tokens": 120,
+      "ms": 423.693
+    },
+    {
+      "question": "İzmir şubesinin adresi nedir?",
+      "candidates": [
+        5,
+        16,
+        4
+      ],
+      "gold": null,
+      "chosen": 5,
+      "tokens": 115,
+      "ms": 385.585
+    },
+    {
+      "question": "Hangi kargo firması kullanılır?",
+      "candidates": [
+        19,
+        5,
+        6
+      ],
+      "gold": null,
+      "chosen": 19,
+      "tokens": 108,
+      "ms": 387.388
+    },
+    {
+      "question": "Depo nerede?",
+      "candidates": [
+        13,
+        7,
+        10
+      ],
+      "gold": null,
+      "chosen": 13,
+      "tokens": 114,
+      "ms": 427.661
+    },
+    {
+      "question": "Faturada KDV oranı nedir?",
+      "candidates": [
+        8,
+        1,
+        0
+      ],
+      "gold": null,
+      "chosen": null,
+      "tokens": 102,
+      "ms": 400.452
+    },
+    {
+      "question": "Mağaza müdürü kimdir?",
+      "candidates": [
+        12,
+        17,
+        9
+      ],
+      "gold": null,
+      "chosen": 12,
+      "tokens": 111,
+      "ms": 413.375
+    }
+  ]
+}
